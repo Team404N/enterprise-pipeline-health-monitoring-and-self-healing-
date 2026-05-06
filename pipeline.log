@@ -1,0 +1,144 @@
+2026-05-01 12:08:31,147 - ETL_Pipeline - INFO - Starting pipeline for covid-19_case_data.csv
+2026-05-01 12:08:31,162 - monitoring.pipeline_monitor - INFO - Started tracking run 1 for covid-19_case_data.csv
+2026-05-01 12:08:31,162 - ingestion.file_ingestion - ERROR - File not found: data\covid-19_case_data.csv
+2026-05-01 12:08:31,162 - recovery.retry_manager - WARNING - Operation failed with error: File not found: data\covid-19_case_data.csv. Retrying in 5 seconds (Attempt 1/3)...
+2026-05-01 12:08:36,166 - ingestion.file_ingestion - ERROR - File not found: data\covid-19_case_data.csv
+2026-05-01 12:08:36,166 - recovery.retry_manager - WARNING - Operation failed with error: File not found: data\covid-19_case_data.csv. Retrying in 10 seconds (Attempt 2/3)...
+2026-05-01 12:08:46,184 - ingestion.file_ingestion - ERROR - File not found: data\covid-19_case_data.csv
+2026-05-01 12:08:46,184 - recovery.retry_manager - WARNING - Operation failed with error: File not found: data\covid-19_case_data.csv. Retrying in 20 seconds (Attempt 3/3)...
+2026-05-01 12:09:06,191 - ingestion.file_ingestion - ERROR - File not found: data\covid-19_case_data.csv
+2026-05-01 12:09:06,191 - recovery.retry_manager - ERROR - Max retries (3) reached. Failing operation.
+2026-05-01 12:09:06,191 - ETL_Pipeline - ERROR - Pipeline failed: File not found: data\covid-19_case_data.csv
+2026-05-01 12:09:06,199 - monitoring.pipeline_monitor - ERROR - Run 1 marked as FAILED. Error: File not found: data\covid-19_case_data.csv
+2026-05-01 12:09:06,204 - recovery.dead_letter_queue - WARNING - Routed 1 records to DLQ: data/dlq\dlq_20260501_120906_covid-19_case_data.csv.csv (Reason: Pipeline Failure)
+2026-05-01 12:09:43,520 - ETL_Pipeline - INFO - Starting pipeline for covid-19_case_data.csv
+2026-05-01 12:09:43,529 - monitoring.pipeline_monitor - INFO - Started tracking run 2 for covid-19_case_data.csv
+2026-05-01 12:09:43,529 - ingestion.file_ingestion - ERROR - File not found: data\covid-19_case_data.csv
+2026-05-01 12:09:43,529 - recovery.retry_manager - WARNING - Operation failed with error: File not found: data\covid-19_case_data.csv. Retrying in 5 seconds (Attempt 1/3)...
+2026-05-01 12:09:48,538 - ingestion.file_ingestion - ERROR - File not found: data\covid-19_case_data.csv
+2026-05-01 12:09:48,539 - recovery.retry_manager - WARNING - Operation failed with error: File not found: data\covid-19_case_data.csv. Retrying in 10 seconds (Attempt 2/3)...
+2026-05-01 12:09:58,548 - ingestion.file_ingestion - ERROR - File not found: data\covid-19_case_data.csv
+2026-05-01 12:09:58,548 - recovery.retry_manager - WARNING - Operation failed with error: File not found: data\covid-19_case_data.csv. Retrying in 20 seconds (Attempt 3/3)...
+2026-05-01 12:10:18,550 - ingestion.file_ingestion - ERROR - File not found: data\covid-19_case_data.csv
+2026-05-01 12:10:18,550 - recovery.retry_manager - ERROR - Max retries (3) reached. Failing operation.
+2026-05-01 12:10:18,550 - ETL_Pipeline - ERROR - Pipeline failed: File not found: data\covid-19_case_data.csv
+2026-05-01 12:10:18,558 - monitoring.pipeline_monitor - ERROR - Run 2 marked as FAILED. Error: File not found: data\covid-19_case_data.csv
+2026-05-01 12:10:18,565 - recovery.dead_letter_queue - WARNING - Routed 1 records to DLQ: data/dlq\dlq_20260501_121018_covid-19_case_data.csv.csv (Reason: Pipeline Failure)
+2026-05-01 12:10:56,487 - ETL_Pipeline - INFO - Starting pipeline for COVID_19_Case_Data.csv
+2026-05-01 12:10:56,497 - monitoring.pipeline_monitor - INFO - Started tracking run 3 for COVID_19_Case_Data.csv
+2026-05-01 12:10:56,499 - ingestion.file_ingestion - INFO - Ingesting file: COVID_19_Case_Data.csv with format .csv
+2026-05-01 12:10:56,514 - ingestion.file_ingestion - INFO - Successfully ingested 959 rows from COVID_19_Case_Data.csv
+2026-05-01 12:10:56,514 - validation.schema_validator - INFO - Starting schema validation...
+2026-05-01 12:10:56,514 - validation.schema_validator - INFO - No explicit schema defined, skipping strict schema validation.
+2026-05-01 12:10:56,514 - validation.quality_checks - INFO - Checking for duplicate records...
+2026-05-01 12:10:56,520 - validation.quality_checks - INFO - No duplicates found.
+2026-05-01 12:10:56,520 - validation.quality_checks - INFO - Handling missing values using strategy: fill...
+2026-05-01 12:10:56,526 - validation.quality_checks - INFO - Filled missing values.
+2026-05-01 12:10:56,539 - ETL_Pipeline - INFO - Pipeline completed successfully. Data saved to data/processed\processed_COVID_19_Case_Data.csv
+2026-05-01 12:10:56,539 - monitoring.pipeline_monitor - INFO - Run 3 marked as SUCCESS. Duration: 0.05s
+2026-05-01 12:12:22,708 - ETL_Pipeline - INFO - Starting pipeline for COVID_19_Case_Data.csv
+2026-05-01 12:12:22,720 - monitoring.pipeline_monitor - INFO - Started tracking run 4 for COVID_19_Case_Data.csv
+2026-05-01 12:12:22,720 - ingestion.file_ingestion - INFO - Ingesting file: COVID_19_Case_Data.csv with format .csv
+2026-05-01 12:12:22,731 - ingestion.file_ingestion - INFO - Successfully ingested 959 rows from COVID_19_Case_Data.csv
+2026-05-01 12:12:22,731 - validation.schema_validator - INFO - Starting schema validation...
+2026-05-01 12:12:22,731 - validation.schema_validator - INFO - No explicit schema defined, skipping strict schema validation.
+2026-05-01 12:12:22,731 - validation.quality_checks - INFO - Checking for duplicate records...
+2026-05-01 12:12:22,735 - validation.quality_checks - INFO - No duplicates found.
+2026-05-01 12:12:22,735 - validation.quality_checks - INFO - Handling missing values using strategy: fill...
+2026-05-01 12:12:22,740 - validation.quality_checks - INFO - Filled missing values.
+2026-05-01 12:12:22,755 - ETL_Pipeline - INFO - Pipeline completed successfully. Data saved to data/processed\processed_COVID_19_Case_Data.csv
+2026-05-01 12:12:22,761 - monitoring.pipeline_monitor - INFO - Run 4 marked as SUCCESS. Duration: 0.05s
+2026-05-03 09:15:47,323 - ETL_Pipeline - INFO - Starting pipeline for COVID_19_Case_Data.csv
+2026-05-03 09:15:47,334 - monitoring.pipeline_monitor - INFO - Started tracking run 5 for COVID_19_Case_Data.csv
+2026-05-03 09:15:47,335 - ingestion.file_ingestion - INFO - Ingesting file: COVID_19_Case_Data.csv with format .csv
+2026-05-03 09:15:47,374 - ingestion.file_ingestion - INFO - Successfully ingested 959 rows from COVID_19_Case_Data.csv
+2026-05-03 09:15:47,374 - validation.schema_validator - INFO - Starting schema validation...
+2026-05-03 09:15:47,374 - validation.schema_validator - INFO - No explicit schema defined, skipping strict schema validation.
+2026-05-03 09:15:47,374 - validation.quality_checks - INFO - Checking for duplicate records...
+2026-05-03 09:15:47,387 - validation.quality_checks - INFO - No duplicates found.
+2026-05-03 09:15:47,387 - validation.quality_checks - INFO - Handling missing values using strategy: fill...
+2026-05-03 09:15:47,392 - validation.quality_checks - INFO - Filled missing values.
+2026-05-03 09:15:47,421 - ETL_Pipeline - INFO - Pipeline completed successfully. Data saved to data/processed\processed_COVID_19_Case_Data.csv
+2026-05-03 09:15:47,428 - monitoring.pipeline_monitor - INFO - Run 5 marked as SUCCESS. Duration: 0.10s
+2026-05-03 09:17:14,386 - ETL_Pipeline - INFO - Starting pipeline for data\COVID_19_Case_Data.csv
+2026-05-03 09:17:14,394 - monitoring.pipeline_monitor - INFO - Started tracking run 6 for data\COVID_19_Case_Data.csv
+2026-05-03 09:17:14,394 - ingestion.file_ingestion - ERROR - File not found: data\data\COVID_19_Case_Data.csv
+2026-05-03 09:17:14,394 - recovery.retry_manager - WARNING - Operation failed with error: File not found: data\data\COVID_19_Case_Data.csv. Retrying in 5 seconds (Attempt 1/3)...
+2026-05-03 09:17:19,409 - ingestion.file_ingestion - ERROR - File not found: data\data\COVID_19_Case_Data.csv
+2026-05-03 09:17:19,409 - recovery.retry_manager - WARNING - Operation failed with error: File not found: data\data\COVID_19_Case_Data.csv. Retrying in 10 seconds (Attempt 2/3)...
+2026-05-03 09:17:29,419 - ingestion.file_ingestion - ERROR - File not found: data\data\COVID_19_Case_Data.csv
+2026-05-03 09:17:29,419 - recovery.retry_manager - WARNING - Operation failed with error: File not found: data\data\COVID_19_Case_Data.csv. Retrying in 20 seconds (Attempt 3/3)...
+2026-05-03 09:17:49,425 - ingestion.file_ingestion - ERROR - File not found: data\data\COVID_19_Case_Data.csv
+2026-05-03 09:17:49,425 - recovery.retry_manager - ERROR - Max retries (3) reached. Failing operation.
+2026-05-03 09:17:49,425 - ETL_Pipeline - ERROR - Pipeline failed: File not found: data\data\COVID_19_Case_Data.csv
+2026-05-03 09:17:49,427 - monitoring.pipeline_monitor - ERROR - Run 6 marked as FAILED. Error: File not found: data\data\COVID_19_Case_Data.csv
+2026-05-03 09:18:06,375 - ETL_Pipeline - INFO - Starting pipeline for COVID_19_Case_Data.csv
+2026-05-03 09:18:06,384 - monitoring.pipeline_monitor - INFO - Started tracking run 7 for COVID_19_Case_Data.csv
+2026-05-03 09:18:06,384 - ingestion.file_ingestion - INFO - Ingesting file: COVID_19_Case_Data.csv with format .csv
+2026-05-03 09:18:06,392 - ingestion.file_ingestion - INFO - Successfully ingested 959 rows from COVID_19_Case_Data.csv
+2026-05-03 09:18:06,392 - validation.schema_validator - INFO - Starting schema validation...
+2026-05-03 09:18:06,392 - validation.schema_validator - INFO - No explicit schema defined, skipping strict schema validation.
+2026-05-03 09:18:06,394 - validation.quality_checks - INFO - Checking for duplicate records...
+2026-05-03 09:18:06,394 - validation.quality_checks - INFO - No duplicates found.
+2026-05-03 09:18:06,394 - validation.quality_checks - INFO - Handling missing values using strategy: fill...
+2026-05-03 09:18:06,403 - validation.quality_checks - INFO - Filled missing values.
+2026-05-03 09:18:06,419 - ETL_Pipeline - INFO - Pipeline completed successfully. Data saved to data/processed\processed_COVID_19_Case_Data.csv
+2026-05-03 09:18:06,424 - monitoring.pipeline_monitor - INFO - Run 7 marked as SUCCESS. Duration: 0.04s
+2026-05-05 23:52:20,225 - ETL_Pipeline - INFO - Starting pipeline for test_data.csv
+2026-05-05 23:52:20,227 - monitoring.pipeline_monitor - INFO - Started tracking run run_1778005340_test_data.csv for test_data.csv
+2026-05-05 23:52:20,227 - ingestion.file_ingestion - INFO - Ingesting file: test_data.csv with format .csv
+2026-05-05 23:52:20,282 - ingestion.file_ingestion - INFO - Successfully ingested 5 rows from test_data.csv
+2026-05-05 23:52:20,282 - validation.schema_validator - INFO - Starting schema validation...
+2026-05-05 23:52:20,310 - validation.schema_validator - INFO - Schema validation completed. Clean rows: 4, Error rows: 1
+2026-05-05 23:52:20,310 - validation.quality_checks - INFO - Checking for duplicate records...
+2026-05-05 23:52:20,315 - validation.quality_checks - WARNING - Found 1 duplicate records.
+2026-05-05 23:52:20,315 - validation.quality_checks - INFO - Checking for missing values...
+2026-05-05 23:52:20,327 - validation.quality_checks - INFO - Found 2 rows with missing values.
+2026-05-05 23:52:20,332 - ETL_Pipeline - INFO - Clean dataset saved to data/processed\processed_test_data.csv
+2026-05-05 23:52:20,349 - ETL_Pipeline - WARNING - Error dataset saved to data/errors\errors_20260505_235220_test_data.csv (4 records)
+2026-05-05 23:52:20,349 - ETL_Pipeline - INFO - Pipeline completed successfully. Clean rows: 1, Error rows: 4
+2026-05-05 23:52:20,375 - monitoring.pipeline_monitor - INFO - Run run_1778005340_test_data.csv marked as SUCCESS. Duration: 0.14s
+2026-05-05 23:53:47,507 - ETL_Pipeline - INFO - Starting pipeline for COVID_19_Case_Data.csv
+2026-05-05 23:53:47,508 - monitoring.pipeline_monitor - INFO - Started tracking run run_1778005427_COVID_19_Case_Data.csv for COVID_19_Case_Data.csv
+2026-05-05 23:53:47,508 - ingestion.file_ingestion - INFO - Ingesting file: COVID_19_Case_Data.csv with format .csv
+2026-05-05 23:53:47,532 - ingestion.file_ingestion - INFO - Successfully ingested 959 rows from COVID_19_Case_Data.csv
+2026-05-05 23:53:47,532 - validation.schema_validator - INFO - Starting schema validation...
+2026-05-05 23:53:47,534 - validation.schema_validator - WARNING - Missing expected column 'id'.
+2026-05-05 23:53:47,534 - validation.schema_validator - WARNING - Missing expected column 'amount'.
+2026-05-05 23:53:47,534 - validation.schema_validator - INFO - Schema validation completed. Clean rows: 959, Error rows: 0
+2026-05-05 23:53:47,534 - validation.quality_checks - INFO - Checking for duplicate records...
+2026-05-05 23:53:47,543 - validation.quality_checks - WARNING - Found 958 duplicate records.
+2026-05-05 23:53:47,543 - validation.quality_checks - INFO - Checking for missing values...
+2026-05-05 23:53:47,561 - validation.quality_checks - INFO - Found 1 rows with missing values.
+2026-05-05 23:53:47,570 - ETL_Pipeline - INFO - Clean dataset saved to data/processed\processed_COVID_19_Case_Data.csv
+2026-05-05 23:53:47,616 - ETL_Pipeline - WARNING - Error dataset saved to data/errors\errors_20260505_235347_COVID_19_Case_Data.csv (959 records)
+2026-05-05 23:53:47,616 - ETL_Pipeline - INFO - Pipeline completed successfully. Clean rows: 0, Error rows: 959
+2026-05-05 23:53:47,632 - monitoring.pipeline_monitor - INFO - Run run_1778005427_COVID_19_Case_Data.csv marked as SUCCESS. Duration: 0.12s
+2026-05-05 23:59:01,983 - ETL_Pipeline - INFO - Starting pipeline for COVID_19_Case_Data.csv
+2026-05-05 23:59:01,991 - monitoring.pipeline_monitor - INFO - Started tracking run run_1778005741_COVID_19_Case_Data.csv for COVID_19_Case_Data.csv
+2026-05-05 23:59:01,992 - ingestion.file_ingestion - INFO - Ingesting file: COVID_19_Case_Data.csv with format .csv
+2026-05-05 23:59:02,014 - ingestion.file_ingestion - INFO - Successfully ingested 959 rows from COVID_19_Case_Data.csv
+2026-05-05 23:59:02,014 - validation.schema_validator - INFO - Starting schema validation...
+2026-05-05 23:59:02,018 - validation.schema_validator - INFO - Schema validation completed. Clean rows: 959, Error rows: 0
+2026-05-05 23:59:02,019 - validation.quality_checks - INFO - Checking for duplicate records...
+2026-05-05 23:59:02,023 - validation.quality_checks - INFO - No duplicates found.
+2026-05-05 23:59:02,024 - validation.quality_checks - INFO - Checking for missing values...
+2026-05-05 23:59:02,060 - validation.quality_checks - INFO - Found 959 rows with missing values.
+2026-05-05 23:59:02,068 - ETL_Pipeline - INFO - Clean dataset saved to data/processed\processed_COVID_19_Case_Data.csv
+2026-05-05 23:59:02,128 - ETL_Pipeline - WARNING - Error dataset saved to data/errors\errors_20260505_235902_COVID_19_Case_Data.csv (959 records)
+2026-05-05 23:59:02,129 - ETL_Pipeline - INFO - Pipeline completed successfully. Clean rows: 0, Error rows: 959
+2026-05-05 23:59:02,148 - monitoring.pipeline_monitor - INFO - Run run_1778005741_COVID_19_Case_Data.csv marked as SUCCESS. Duration: 0.16s
+2026-05-06 00:00:09,577 - ETL_Pipeline - INFO - Starting pipeline for COVID_19_Case_Data.csv
+2026-05-06 00:00:09,578 - monitoring.pipeline_monitor - INFO - Started tracking run run_1778005809_COVID_19_Case_Data.csv for COVID_19_Case_Data.csv
+2026-05-06 00:00:09,578 - ingestion.file_ingestion - INFO - Ingesting file: COVID_19_Case_Data.csv with format .csv
+2026-05-06 00:00:09,599 - ingestion.file_ingestion - INFO - Successfully ingested 959 rows from COVID_19_Case_Data.csv
+2026-05-06 00:00:09,599 - validation.schema_validator - INFO - Starting schema validation...
+2026-05-06 00:00:09,607 - validation.schema_validator - INFO - Schema validation completed. Clean rows: 959, Error rows: 0
+2026-05-06 00:00:09,608 - validation.quality_checks - INFO - Checking for duplicate records...
+2026-05-06 00:00:09,615 - validation.quality_checks - INFO - No duplicates found.
+2026-05-06 00:00:09,615 - validation.quality_checks - INFO - Checking for missing values...
+2026-05-06 00:00:09,665 - validation.quality_checks - INFO - Found 959 rows with missing values.
+2026-05-06 00:00:09,672 - ETL_Pipeline - INFO - Clean dataset saved to data/processed\processed_COVID_19_Case_Data.csv
+2026-05-06 00:00:09,720 - ETL_Pipeline - WARNING - Error dataset saved to data/errors\errors_20260506_000009_COVID_19_Case_Data.csv (959 records)
+2026-05-06 00:00:09,722 - ETL_Pipeline - INFO - Pipeline completed successfully. Clean rows: 0, Error rows: 959
+2026-05-06 00:00:09,748 - monitoring.pipeline_monitor - INFO - Run run_1778005809_COVID_19_Case_Data.csv marked as SUCCESS. Duration: 0.17s

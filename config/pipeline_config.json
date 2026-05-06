@@ -1,0 +1,22 @@
+{
+  "datasets": {
+    "default": {
+      "schema": {
+        "OBJECTID": {"type": "int64", "required": true, "default": null},
+        "confirmed": {"type": "numeric", "required": false, "default": 0},
+        "status": {"type": "string", "required": false, "default": "unknown"}
+      },
+      "column_mapping": {
+        "id": "OBJECTID",
+        "Cases": "confirmed",
+        "State": "status"
+      },
+      "ingestion_params": {
+        "delimiter": ",",
+        "encoding": "utf-8",
+        "header_row": 0
+      },
+      "primary_keys": ["OBJECTID"]
+    }
+  }
+}

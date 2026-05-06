@@ -1,0 +1,7 @@
+id,Cases,State
+1,150,California
+2,,Texas
+3,100,New York
+1,150,California
+4,200,Florida
+5,not_a_number,Ohio

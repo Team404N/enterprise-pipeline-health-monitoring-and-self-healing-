@@ -1,0 +1,5 @@
+error_reason,id,amount,status,date
+Type cast failed for column 'amount' to 'numeric',2,invalid_amount,ACTIVE,2023-01-02
+Duplicate Row,1,100.5,ACTIVE,2023-01-01
+Missing value in required column 'amount',3,,INACTIVE,2023-01-03
+Missing value in required column 'status',4,200.0,,2023-01-04
