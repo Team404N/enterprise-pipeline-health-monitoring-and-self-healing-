@@ -1,22 +1,243 @@
 {
+
+
+ 
+
   "datasets": {
-    "default": {
+
+
+ 
+
+    "COVID_19_Case_Data.csv": {
+
+
+ 
+
       "schema": {
-        "OBJECTID": {"type": "int64", "required": true, "default": null},
-        "confirmed": {"type": "numeric", "required": false, "default": 0},
-        "status": {"type": "string", "required": false, "default": "unknown"}
+
+
+ 
+
+        "OBJECTID": {"type": "int64", "required": true},
+
+
+ 
+
+        "name": {"type": "string", "required": false},
+
+
+ 
+
+        "reportdt": {"type": "datetime", "required": false},
+
+
+ 
+
+        "confirmed": {"type": "int64", "required": false, "default": 0},
+
+
+ 
+
+        "recovered": {"type": "int64", "required": false, "default": 0},
+
+
+ 
+
+        "deaths": {"type": "int64", "required": false, "default": 0},
+
+
+ 
+
+        "active": {"type": "int64", "required": false, "default": 0},
+
+
+ 
+
+        "tested": {"type": "int64", "required": false, "default": 0}
+
+
+ 
+
       },
-      "column_mapping": {
-        "id": "OBJECTID",
-        "Cases": "confirmed",
-        "State": "status"
-      },
+
+
+ 
+
+      "primary_keys": ["OBJECTID"],
+
+
+ 
+
       "ingestion_params": {
+
+
+ 
+
         "delimiter": ",",
+
+
+ 
+
         "encoding": "utf-8",
+
+
+ 
+
         "header_row": 0
+
+
+ 
+
+      }
+
+
+ 
+
+    },
+
+
+
+ 
+
+
+
+
+ 
+
+    "Dialysis_Clinics.csv": {
+
+
+ 
+
+      "schema": {
+
+
+ 
+
+        "X": {"type": "float64", "required": true},
+
+
+ 
+
+        "Y": {"type": "float64", "required": true},
+
+
+ 
+
+        "NAME": {"type": "string", "required": true},
+
+
+ 
+
+        "ADDRESS": {"type": "string", "required": false},
+
+
+ 
+
+        "PHONE": {"type": "string", "required": false},
+
+
+ 
+
+        "LICENSE_NUM": {"type": "string", "required": false},
+
+
+ 
+
+        "WARD": {"type": "string", "required": false},
+
+
+ 
+
+        "WEB_URL": {"type": "string", "required": false},
+
+
+ 
+
+        "XCOORD": {"type": "float64", "required": false},
+
+
+ 
+
+        "YCOORD": {"type": "float64", "required": false},
+
+
+ 
+
+        "MAR_ID": {"type": "string", "required": false},
+
+
+ 
+
+        "SE_ANNO_CAD_DATA": {"type": "string", "required": false},
+
+
+ 
+
+        "GLOBALID": {"type": "string", "required": false},
+
+
+ 
+
+        "CREATED": {"type": "datetime", "required": false},
+
+
+ 
+
+        "EDITED": {"type": "datetime", "required": false},
+
+
+ 
+
+        "OBJECTID": {"type": "int64", "required": true}
+
+
+ 
+
       },
-      "primary_keys": ["OBJECTID"]
+
+
+ 
+
+      "primary_keys": ["OBJECTID"],
+
+
+ 
+
+      "ingestion_params": {
+
+
+ 
+
+        "delimiter": ",",
+
+
+ 
+
+        "encoding": "utf-8",
+
+
+ 
+
+        "header_row": 0
+
+
+ 
+
+      }
+
+
+ 
+
     }
+
+
+ 
+
   }
+
+
+ 
+
 }
+

@@ -142,3 +142,123 @@
 2026-05-06 00:00:09,720 - ETL_Pipeline - WARNING - Error dataset saved to data/errors\errors_20260506_000009_COVID_19_Case_Data.csv (959 records)
 2026-05-06 00:00:09,722 - ETL_Pipeline - INFO - Pipeline completed successfully. Clean rows: 0, Error rows: 959
 2026-05-06 00:00:09,748 - monitoring.pipeline_monitor - INFO - Run run_1778005809_COVID_19_Case_Data.csv marked as SUCCESS. Duration: 0.17s
+2026-05-11 22:45:13,573 - ETL_Pipeline - INFO - No files found pending ingestion in data/raw/
+2026-05-11 22:50:12,393 - ETL_Pipeline - INFO - Found 1 files to process.
+2026-05-11 22:50:12,394 - ETL_Pipeline - INFO - Using ProcessPoolExecutor with 4 workers.
+2026-05-11 22:50:13,139 - ETL_Pipeline - INFO - Starting pipeline for test_data.csv in process 17752
+2026-05-11 22:50:13,142 - monitoring.pipeline_monitor - INFO - Started tracking run run_1778520013_test_data.csv for test_data.csv
+2026-05-11 22:50:13,142 - ingestion.file_ingestion - INFO - Ingesting file: test_data.csv with format .csv
+2026-05-11 22:50:13,145 - ingestion.file_ingestion - INFO - Successfully ingested 4 rows from test_data.csv
+2026-05-11 22:50:13,145 - validation.schema_validator - INFO - Starting schema validation...
+2026-05-11 22:50:13,149 - validation.schema_validator - INFO - Applied column mapping: {'id': 'OBJECTID', 'Cases': 'confirmed', 'State': 'status'}
+2026-05-11 22:50:13,159 - validation.schema_validator - INFO - Schema validation completed. Clean rows: 3, Error rows: 1
+2026-05-11 22:50:13,159 - validation.quality_checks - INFO - Checking for duplicate records...
+2026-05-11 22:50:13,168 - validation.quality_checks - INFO - No duplicates found.
+2026-05-11 22:50:13,169 - validation.quality_checks - INFO - Checking for missing values in required columns...
+2026-05-11 22:50:13,175 - ETL_Pipeline - INFO - Clean dataset saved to D:\bd\data\target\clean_test_data.csv
+2026-05-11 22:50:13,176 - load.db_persistence - INFO - Saving data to DB: D:\bd\data\target_db.sqlite, table: clean_data
+2026-05-11 22:50:13,191 - load.db_persistence - INFO - Successfully saved 3 rows to DB table 'clean_data'.
+2026-05-11 22:50:13,195 - ETL_Pipeline - WARNING - Error dataset saved to D:\bd\data\errors\errors_20260511_225013_test_data.csv (1 records)
+2026-05-11 22:50:13,198 - ETL_Pipeline - INFO - Pipeline completed successfully for test_data.csv. Clean rows: 3, Error rows: 1
+2026-05-11 22:50:13,211 - monitoring.pipeline_monitor - INFO - Run run_1778520013_test_data.csv marked as SUCCESS. Duration: 0.07s
+2026-05-11 23:04:19,531 - ETL_Pipeline - INFO - Found 2 files to process.
+2026-05-11 23:04:19,531 - ETL_Pipeline - INFO - Using ProcessPoolExecutor with 4 workers.
+2026-05-11 23:04:20,310 - ETL_Pipeline - INFO - Starting pipeline for COVID_19_Case_Data.csv in process 11552
+2026-05-11 23:04:20,317 - ETL_Pipeline - INFO - Starting pipeline for Dialysis_Clinics.csv in process 1648
+2026-05-11 23:04:20,317 - monitoring.pipeline_monitor - INFO - Started tracking run run_1778520860_COVID_19_Case_Data.csv for COVID_19_Case_Data.csv
+2026-05-11 23:04:20,318 - ingestion.file_ingestion - INFO - Ingesting file: COVID_19_Case_Data.csv with format .csv
+2026-05-11 23:04:20,318 - monitoring.pipeline_monitor - INFO - Started tracking run run_1778520860_Dialysis_Clinics.csv for Dialysis_Clinics.csv
+2026-05-11 23:04:20,318 - ingestion.file_ingestion - INFO - Ingesting file: Dialysis_Clinics.csv with format .csv
+2026-05-11 23:04:20,325 - ingestion.file_ingestion - INFO - Successfully ingested 22 rows from Dialysis_Clinics.csv
+2026-05-11 23:04:20,326 - validation.schema_validator - INFO - Starting schema validation...
+2026-05-11 23:04:20,328 - validation.schema_validator - INFO - Applied column mapping: {'id': 'OBJECTID', 'Cases': 'confirmed', 'State': 'status'}
+2026-05-11 23:04:20,328 - validation.schema_validator - INFO - Inserting missing column 'confirmed' with default value '0'.
+2026-05-11 23:04:20,329 - validation.schema_validator - INFO - Inserting missing column 'status' with default value 'unknown'.
+2026-05-11 23:04:20,330 - ingestion.file_ingestion - INFO - Successfully ingested 959 rows from COVID_19_Case_Data.csv
+2026-05-11 23:04:20,332 - validation.schema_validator - INFO - Starting schema validation...
+2026-05-11 23:04:20,332 - validation.schema_validator - INFO - Schema validation completed. Clean rows: 22, Error rows: 0
+2026-05-11 23:04:20,332 - validation.quality_checks - INFO - Checking for duplicate records...
+2026-05-11 23:04:20,333 - validation.schema_validator - INFO - Applied column mapping: {'id': 'OBJECTID', 'Cases': 'confirmed', 'State': 'status'}
+2026-05-11 23:04:20,334 - validation.schema_validator - INFO - Inserting missing column 'status' with default value 'unknown'.
+2026-05-11 23:04:20,335 - validation.quality_checks - INFO - No duplicates found.
+2026-05-11 23:04:20,335 - validation.quality_checks - INFO - Checking for missing values in required columns...
+2026-05-11 23:04:20,337 - validation.schema_validator - INFO - Schema validation completed. Clean rows: 959, Error rows: 0
+2026-05-11 23:04:20,337 - validation.quality_checks - INFO - Checking for duplicate records...
+2026-05-11 23:04:20,339 - validation.quality_checks - INFO - No duplicates found.
+2026-05-11 23:04:20,339 - validation.quality_checks - INFO - Checking for missing values in required columns...
+2026-05-11 23:04:20,342 - ETL_Pipeline - INFO - Clean dataset saved to D:\bd\data\target\clean_Dialysis_Clinics.csv
+2026-05-11 23:04:20,342 - load.db_persistence - INFO - Saving data to DB: D:\bd\data\target_db.sqlite, table: clean_data
+2026-05-11 23:04:20,348 - load.db_persistence - ERROR - Failed to save to DB: table clean_data has no column named X
+2026-05-11 23:04:20,348 - ETL_Pipeline - ERROR - Pipeline failed for Dialysis_Clinics.csv: table clean_data has no column named X
+2026-05-11 23:04:20,361 - monitoring.pipeline_monitor - ERROR - Run run_1778520860_Dialysis_Clinics.csv marked as FAILED. Error: table clean_data has no column named X
+2026-05-11 23:04:20,370 - ETL_Pipeline - INFO - Clean dataset saved to D:\bd\data\target\clean_COVID_19_Case_Data.csv
+2026-05-11 23:04:20,370 - load.db_persistence - INFO - Saving data to DB: D:\bd\data\target_db.sqlite, table: clean_data
+2026-05-11 23:04:20,380 - load.db_persistence - ERROR - Failed to save to DB: table clean_data has no column named name
+2026-05-11 23:04:20,380 - ETL_Pipeline - ERROR - Pipeline failed for COVID_19_Case_Data.csv: table clean_data has no column named name
+2026-05-11 23:04:20,389 - monitoring.pipeline_monitor - ERROR - Run run_1778520860_COVID_19_Case_Data.csv marked as FAILED. Error: table clean_data has no column named name
+2026-05-11 23:05:15,847 - ETL_Pipeline - INFO - Found 2 files to process.
+2026-05-11 23:05:15,848 - ETL_Pipeline - INFO - Using ProcessPoolExecutor with 4 workers.
+2026-05-11 23:05:17,135 - ETL_Pipeline - INFO - Starting pipeline for COVID_19_Case_Data.csv in process 13364
+2026-05-11 23:05:17,136 - monitoring.pipeline_monitor - INFO - Started tracking run run_1778520917_COVID_19_Case_Data.csv for COVID_19_Case_Data.csv
+2026-05-11 23:05:17,137 - ingestion.file_ingestion - INFO - Ingesting file: COVID_19_Case_Data.csv with format .csv
+2026-05-11 23:05:17,148 - ingestion.file_ingestion - INFO - Successfully ingested 959 rows from COVID_19_Case_Data.csv
+2026-05-11 23:05:17,148 - validation.schema_validator - INFO - Starting schema validation...
+2026-05-11 23:05:17,151 - validation.schema_validator - INFO - Applied column mapping: {'id': 'OBJECTID', 'Cases': 'confirmed', 'State': 'status'}
+2026-05-11 23:05:17,151 - validation.schema_validator - INFO - Inserting missing column 'status' with default value 'unknown'.
+2026-05-11 23:05:17,155 - validation.schema_validator - INFO - Schema validation completed. Clean rows: 959, Error rows: 0
+2026-05-11 23:05:17,155 - validation.quality_checks - INFO - Checking for duplicate records...
+2026-05-11 23:05:17,155 - ETL_Pipeline - INFO - Starting pipeline for Dialysis_Clinics.csv in process 14656
+2026-05-11 23:05:17,156 - monitoring.pipeline_monitor - INFO - Started tracking run run_1778520917_Dialysis_Clinics.csv for Dialysis_Clinics.csv
+2026-05-11 23:05:17,157 - ingestion.file_ingestion - INFO - Ingesting file: Dialysis_Clinics.csv with format .csv
+2026-05-11 23:05:17,157 - validation.quality_checks - INFO - No duplicates found.
+2026-05-11 23:05:17,158 - validation.quality_checks - INFO - Checking for missing values in required columns...
+2026-05-11 23:05:17,164 - ingestion.file_ingestion - INFO - Successfully ingested 22 rows from Dialysis_Clinics.csv
+2026-05-11 23:05:17,164 - validation.schema_validator - INFO - Starting schema validation...
+2026-05-11 23:05:17,165 - validation.schema_validator - INFO - Applied column mapping: {'id': 'OBJECTID', 'Cases': 'confirmed', 'State': 'status'}
+2026-05-11 23:05:17,166 - validation.schema_validator - INFO - Inserting missing column 'confirmed' with default value '0'.
+2026-05-11 23:05:17,167 - validation.schema_validator - INFO - Inserting missing column 'status' with default value 'unknown'.
+2026-05-11 23:05:17,169 - validation.schema_validator - INFO - Schema validation completed. Clean rows: 22, Error rows: 0
+2026-05-11 23:05:17,170 - validation.quality_checks - INFO - Checking for duplicate records...
+2026-05-11 23:05:17,171 - validation.quality_checks - INFO - No duplicates found.
+2026-05-11 23:05:17,172 - validation.quality_checks - INFO - Checking for missing values in required columns...
+2026-05-11 23:05:17,180 - ETL_Pipeline - INFO - Clean dataset saved to D:\bd\data\target\clean_Dialysis_Clinics.csv
+2026-05-11 23:05:17,180 - load.db_persistence - INFO - Saving data to DB: D:\bd\data\target_db.sqlite, table: clean_Dialysis_Clinics
+2026-05-11 23:05:17,192 - load.db_persistence - INFO - Successfully saved 22 rows to DB table 'clean_Dialysis_Clinics'.
+2026-05-11 23:05:17,193 - ETL_Pipeline - INFO - Pipeline completed successfully for Dialysis_Clinics.csv. Clean rows: 22, Error rows: 0
+2026-05-11 23:05:17,200 - ETL_Pipeline - INFO - Clean dataset saved to D:\bd\data\target\clean_COVID_19_Case_Data.csv
+2026-05-11 23:05:17,201 - load.db_persistence - INFO - Saving data to DB: D:\bd\data\target_db.sqlite, table: clean_COVID_19_Case_Data
+2026-05-11 23:05:17,209 - monitoring.pipeline_monitor - INFO - Run run_1778520917_Dialysis_Clinics.csv marked as SUCCESS. Duration: 0.05s
+2026-05-11 23:05:17,229 - load.db_persistence - INFO - Successfully saved 959 rows to DB table 'clean_COVID_19_Case_Data'.
+2026-05-11 23:05:17,232 - ETL_Pipeline - INFO - Pipeline completed successfully for COVID_19_Case_Data.csv. Clean rows: 959, Error rows: 0
+2026-05-11 23:05:17,242 - monitoring.pipeline_monitor - INFO - Run run_1778520917_COVID_19_Case_Data.csv marked as SUCCESS. Duration: 0.10s
+2026-05-11 23:13:14,263 - ETL_Pipeline - INFO - Found 2 files to process.
+2026-05-11 23:13:14,267 - ETL_Pipeline - INFO - Using ProcessPoolExecutor with 4 workers.
+2026-05-11 23:13:15,040 - ETL_Pipeline - INFO - Starting pipeline for COVID_19_Case_Data.csv in process 8660
+2026-05-11 23:13:15,044 - monitoring.pipeline_monitor - INFO - Started tracking run run_1778521395_COVID_19_Case_Data.csv for COVID_19_Case_Data.csv
+2026-05-11 23:13:15,045 - ingestion.file_ingestion - INFO - Ingesting file: COVID_19_Case_Data.csv with format .csv
+2026-05-11 23:13:15,051 - ETL_Pipeline - INFO - Starting pipeline for Dialysis_Clinics.csv in process 18244
+2026-05-11 23:13:15,052 - monitoring.pipeline_monitor - INFO - Started tracking run run_1778521395_Dialysis_Clinics.csv for Dialysis_Clinics.csv
+2026-05-11 23:13:15,052 - ingestion.file_ingestion - INFO - Ingesting file: Dialysis_Clinics.csv with format .csv
+2026-05-11 23:13:15,055 - ingestion.file_ingestion - INFO - Successfully ingested 959 rows from COVID_19_Case_Data.csv
+2026-05-11 23:13:15,055 - validation.schema_validator - INFO - Starting schema validation...
+2026-05-11 23:13:15,057 - ingestion.file_ingestion - INFO - Successfully ingested 22 rows from Dialysis_Clinics.csv
+2026-05-11 23:13:15,057 - validation.schema_validator - INFO - Starting schema validation...
+2026-05-11 23:13:15,058 - validation.schema_validator - INFO - Schema validation completed. Clean rows: 959, Error rows: 0
+2026-05-11 23:13:15,059 - validation.quality_checks - INFO - Checking for duplicate records...
+2026-05-11 23:13:15,059 - validation.schema_validator - INFO - Schema validation completed. Clean rows: 22, Error rows: 0
+2026-05-11 23:13:15,060 - validation.quality_checks - INFO - Checking for duplicate records...
+2026-05-11 23:13:15,062 - validation.quality_checks - INFO - No duplicates found.
+2026-05-11 23:13:15,062 - validation.quality_checks - INFO - Checking for missing values in required columns...
+2026-05-11 23:13:15,062 - validation.quality_checks - INFO - No duplicates found.
+2026-05-11 23:13:15,062 - validation.quality_checks - INFO - Checking for missing values in required columns...
+2026-05-11 23:13:15,068 - ETL_Pipeline - INFO - Clean dataset saved to D:\bd\data\target\clean_Dialysis_Clinics.csv
+2026-05-11 23:13:15,069 - load.db_persistence - INFO - Saving data to DB: D:\bd\data\target_db.sqlite, table: clean_Dialysis_Clinics
+2026-05-11 23:13:15,081 - load.db_persistence - INFO - Successfully saved 22 rows to DB table 'clean_Dialysis_Clinics'.
+2026-05-11 23:13:15,085 - ETL_Pipeline - INFO - Pipeline completed successfully for Dialysis_Clinics.csv. Clean rows: 22, Error rows: 0
+2026-05-11 23:13:15,093 - ETL_Pipeline - INFO - Clean dataset saved to D:\bd\data\target\clean_COVID_19_Case_Data.csv
+2026-05-11 23:13:15,093 - load.db_persistence - INFO - Saving data to DB: D:\bd\data\target_db.sqlite, table: clean_COVID_19_Case_Data
+2026-05-11 23:13:15,097 - monitoring.pipeline_monitor - INFO - Run run_1778521395_Dialysis_Clinics.csv marked as SUCCESS. Duration: 0.04s
+2026-05-11 23:13:15,120 - load.db_persistence - INFO - Successfully saved 959 rows to DB table 'clean_COVID_19_Case_Data'.
+2026-05-11 23:13:15,121 - ETL_Pipeline - INFO - Pipeline completed successfully for COVID_19_Case_Data.csv. Clean rows: 959, Error rows: 0
+2026-05-11 23:13:15,134 - monitoring.pipeline_monitor - INFO - Run run_1778521395_COVID_19_Case_Data.csv marked as SUCCESS. Duration: 0.09s
+2026-05-12 00:22:23,795 - ETL_Pipeline - INFO - No files found pending ingestion in data/raw/

@@ -1,2 +1,0 @@
-failed_file,error,dlq_reason,dlq_timestamp
-covid-19_case_data.csv,File not found: data\covid-19_case_data.csv,Pipeline Failure,20260501_121018
