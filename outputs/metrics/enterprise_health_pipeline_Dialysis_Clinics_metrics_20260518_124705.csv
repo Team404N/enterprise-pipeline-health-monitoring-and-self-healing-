@@ -1,0 +1,2 @@
+pipeline_id,dataset_name,status,total_records,error_records,health_score,runtime_seconds,execution_timestamp
+enterprise_health_pipeline_Dialysis_Clinics,Dialysis_Clinics.csv,SUCCESS,22,3,100.0,0.13,2026-05-18T12:47:05.752104

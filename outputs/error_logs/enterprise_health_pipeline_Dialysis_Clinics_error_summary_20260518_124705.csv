@@ -1,0 +1,4 @@
+error_type,column,method,fill_value,total_count
+MISSING_OR_ZERO_VALUE_FILLED,LICENSE_NUM,mode,HFD05-0003,2
+MISSING_OR_ZERO_VALUE_FILLED,SE_ANNO_CAD_DATA,default,1,22
+MISSING_OR_ZERO_VALUE_FILLED,WEB_URL,mode,https://davita.com/locations/dc/washington/1730-hamlin-st-ne--5689/,1
